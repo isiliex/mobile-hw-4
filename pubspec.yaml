@@ -1,0 +1,25 @@
+name: barcode_store
+description: Barcode based product query application (BIM 493 - Assignment 4).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  path: ^1.9.0
+  provider: ^6.1.2
+  sqflite: ^2.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  # Only used by the tests, to run a real SQLite database without a device.
+  sqflite_common_ffi: ^2.3.4
+
+flutter:
+  uses-material-design: true
