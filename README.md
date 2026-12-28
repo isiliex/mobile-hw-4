@@ -58,3 +58,10 @@ flutter test
 | TaxRate | INTEGER | Not null, 0-100 |
 | Price | REAL | Not null, including tax |
 | StockInfo | INTEGER | Can be null, not negative |
+
+## Team
+
+| Full name | Student ID | Contribution |
+| --- | --- | --- |
+| Emre Çelik | 11923640488 | Product data model, barcode search, product listing, README |
+| Işıl Edis | 39376419406 | Add/edit/delete product workflows, form validation, responsive product display, tests |
