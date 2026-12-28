@@ -65,3 +65,5 @@ flutter test
 | --- | --- | --- |
 | Emre Çelik | 11923640488 | Product data model, barcode search, product listing, README |
 | Işıl Edis | 39376419406 | Add/edit/delete product workflows, form validation, responsive product display, tests |
+
+
